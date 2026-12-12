@@ -94,7 +94,7 @@
       "created": 1796977118615
     },
     {
-      "id": "zone-zmwx5aiir-h-2026-12-10",
+      "id": "zone-zmwx5aiir-h-2026-12-11",
       "zone": "zmwx5aiir",
       "sym": "NVDA",
       "name": "NVIDIA",
@@ -102,7 +102,7 @@
       "price": 98.7917,
       "label": "entrée dans ma zone ◯ 79,38 – 98,79 (par le haut)",
       "note": "",
-      "created": 1796977118615
+      "created": 1797064355206
     },
     {
       "sym": "HEIA.AS",
@@ -177,6 +177,18 @@
       "created": 1796977119109
     },
     {
+      "sym": "LMT",
+      "name": "Lockheed Martin",
+      "op": "above",
+      "price": 619.5,
+      "bia": true,
+      "auto": true,
+      "label": "Biarritz · résistance 610,36–619,50 · 3 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (624,99), sans élastique tendu.",
+      "id": "bia-LMT-619.5-2026-08-12",
+      "created": 1797064356018
+    },
+    {
       "sym": "DIM.PA",
       "name": "Sartorius Stedim Biotech",
       "op": "above",
@@ -186,18 +198,6 @@
       "label": "Biarritz · résistance 228,40–229,80 · 2 contacts",
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (229,25), sans élastique tendu.",
       "id": "bia-DIM.PA-229.8-2026-10-29",
-      "created": 1796977119109
-    },
-    {
-      "sym": "LMT",
-      "name": "Lockheed Martin",
-      "op": "above",
-      "price": 628.76,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 619,50–628,76 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (624,01), sans élastique tendu.",
-      "id": "bia-LMT-628.76-2026-11-12",
       "created": 1796977119109
     },
     {
@@ -219,8 +219,8 @@
       "price": 288.72,
       "bia": true,
       "auto": true,
-      "label": "Biarritz · résistance 283,53–288,72 · 4 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (280,74), sans élastique tendu.",
+      "label": "Biarritz · résistance 286,66–288,72 · 3 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (281,51), sans élastique tendu.",
       "id": "bia-MCD-288.72-2026-07-07",
       "created": 1796977119109
     },
@@ -235,18 +235,6 @@
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (89,01), sans élastique tendu.",
       "id": "bia-ATE.PA-92-2026-10-26",
       "created": 1796987838323
-    },
-    {
-      "sym": "HUM",
-      "name": "Humana",
-      "op": "above",
-      "price": 434.13,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 428,88–434,13 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (435,68), sans élastique tendu.",
-      "id": "bia-HUM-434.13-2026-07-16",
-      "created": 1796884326262
     },
     {
       "sym": "ELEC.PA",
@@ -297,15 +285,16 @@
       "created": 1796987838323
     },
     {
-      "sym": "MCD",
-      "name": "McDonald's",
+      "sym": "DG.PA",
+      "name": "Vinci",
       "op": "above",
-      "price": 289.1292,
-      "label": "S→R hebdo 283,46 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-MCD-W-SR-283.46-b-2026-12-07",
+      "price": 121.6,
+      "bia": true,
       "auto": true,
-      "created": 1796751934242
+      "label": "Biarritz · résistance 121,50 · 2 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (116,04), sans élastique tendu.",
+      "id": "bia-DG.PA-121.6-2026-07-17",
+      "created": 1797064356018
     },
     {
       "sym": "EDEN.PA",
@@ -328,17 +317,6 @@
       "id": "auto-IWDA.AS-D-RS-124.61-r-2026-12-11",
       "auto": true,
       "created": 1796987838991
-    },
-    {
-      "sym": "GE",
-      "name": "GE Aerospace",
-      "op": "above",
-      "price": 343.2606,
-      "label": "S→R hebdo 336,53 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-GE-W-SR-336.53-b-2026-11-30",
-      "auto": true,
-      "created": 1796977119521
     },
     {
       "sym": "DIM.PA",
@@ -407,37 +385,15 @@
       "created": 1796977119521
     },
     {
-      "sym": "DECK",
-      "name": "Deckers Outdoor",
+      "sym": "WMT",
+      "name": "Walmart",
       "op": "above",
-      "price": 80.33,
-      "label": "R→S hebdo 74,08 · réaction",
+      "price": 126.54,
+      "label": "R→S jour 122,94 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-DECK-W-RS-74.08-r-2026-12-07",
+      "id": "auto-WMT-D-RS-122.94-r-2026-12-11",
       "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "DECK",
-      "name": "Deckers Outdoor",
-      "op": "above",
-      "price": 77.3318,
-      "label": "S→R jour 78,91 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-DECK-D-SR-78.91-a-2026-12-10",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "DECK",
-      "name": "Deckers Outdoor",
-      "op": "above",
-      "price": 80.4882,
-      "label": "S→R jour 78,91 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-DECK-D-SR-78.91-b-2026-12-10",
-      "auto": true,
-      "created": 1796977119521
+      "created": 1797064356692
     },
     {
       "sym": "LPE.PA",
@@ -484,17 +440,6 @@
       "created": 1796977119521
     },
     {
-      "sym": "WMT",
-      "name": "Walmart",
-      "op": "above",
-      "price": 125.69,
-      "label": "R→S jour 122,94 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-WMT-D-RS-122.94-r-2026-12-10",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
       "sym": "AMP.MI",
       "name": "Amplifon",
       "op": "above",
@@ -515,6 +460,116 @@
       "id": "auto-AMP.MI-D-SR-12.82-a-2026-12-11",
       "auto": true,
       "created": 1796987838991
+    },
+    {
+      "sym": "AVGO",
+      "name": "Broadcom",
+      "op": "above",
+      "price": 363.5586,
+      "label": "S→R hebdo 356,43 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-AVGO-W-SR-356.43-b-2026-12-07",
+      "auto": true,
+      "created": 1796977119521
+    },
+    {
+      "sym": "C",
+      "name": "Citigroup",
+      "op": "above",
+      "price": 117,
+      "label": "R→S hebdo 105,59 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-C-W-RS-105.59-r-2026-12-07",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "C",
+      "name": "Citigroup",
+      "op": "above",
+      "price": 117.3648,
+      "label": "S→R hebdo 119,76 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-C-W-SR-119.76-a-2026-12-07",
+      "auto": true,
+      "created": 1796977119521
+    },
+    {
+      "sym": "C",
+      "name": "Citigroup",
+      "op": "above",
+      "price": 122.1552,
+      "label": "S→R hebdo 119,76 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-C-W-SR-119.76-b-2026-12-07",
+      "auto": true,
+      "created": 1796977119521
+    },
+    {
+      "sym": "C",
+      "name": "Citigroup",
+      "op": "above",
+      "price": 109.07,
+      "label": "R→S jour 105,59 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-C-D-RS-105.59-r-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "EXPE",
+      "name": "Expedia",
+      "op": "above",
+      "price": 256.2014,
+      "label": "S→R jour 261,43 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-EXPE-D-SR-261.43-a-2026-12-08",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "EXPE",
+      "name": "Expedia",
+      "op": "above",
+      "price": 266.6586,
+      "label": "S→R jour 261,43 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-EXPE-D-SR-261.43-b-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "ABI.BR",
+      "name": "AB InBev",
+      "op": "below",
+      "price": 71.4204,
+      "label": "R→S jour 70,02 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-ABI.BR-D-RS-70.02-c-2026-12-09",
+      "auto": true,
+      "created": 1796987838991
+    },
+    {
+      "sym": "ABI.BR",
+      "name": "AB InBev",
+      "op": "above",
+      "price": 71.64,
+      "label": "R→S jour 70,02 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-ABI.BR-D-RS-70.02-r-2026-12-11",
+      "auto": true,
+      "created": 1796977119521
+    },
+    {
+      "sym": "^GSPC",
+      "name": "S&P 500",
+      "op": "below",
+      "price": 7058.7466,
+      "label": "R→S hebdo 6.920,34 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-^GSPC-W-RS-6920.3398-c-2026-11-30",
+      "auto": true,
+      "created": 1797064356692
     },
     {
       "sym": "^GSPC",
@@ -550,48 +605,59 @@
       "created": 1796977119521
     },
     {
-      "sym": "ABI.BR",
-      "name": "AB InBev",
-      "op": "below",
-      "price": 71.4204,
-      "label": "R→S jour 70,02 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-ABI.BR-D-RS-70.02-c-2026-12-09",
-      "auto": true,
-      "created": 1796987838991
-    },
-    {
-      "sym": "ABI.BR",
-      "name": "AB InBev",
+      "sym": "^GSPC",
+      "name": "S&P 500",
       "op": "above",
-      "price": 71.64,
-      "label": "R→S jour 70,02 · réaction",
+      "price": 7124.7402,
+      "label": "R→S jour 6.920,34 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-ABI.BR-D-RS-70.02-r-2026-12-11",
+      "id": "auto-^GSPC-D-RS-6920.3398-r-2026-12-11",
       "auto": true,
-      "created": 1796977119521
+      "created": 1797064356692
     },
     {
-      "sym": "NVDA",
-      "name": "NVIDIA",
+      "sym": "DECK",
+      "name": "Deckers Outdoor",
       "op": "below",
-      "price": 125.3478,
-      "label": "R→S jour 122,89 · contact",
+      "price": 75.5616,
+      "label": "R→S hebdo 74,08 · contact",
       "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-NVDA-D-RS-122.89-c-2026-12-09",
+      "id": "auto-DECK-W-RS-74.08-c-2026-11-30",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "DECK",
+      "name": "Deckers Outdoor",
+      "op": "above",
+      "price": 80.33,
+      "label": "R→S hebdo 74,08 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-DECK-W-RS-74.08-r-2026-12-07",
       "auto": true,
       "created": 1796977119521
     },
     {
-      "sym": "NVDA",
-      "name": "NVIDIA",
+      "sym": "DECK",
+      "name": "Deckers Outdoor",
       "op": "above",
-      "price": 132.89,
-      "label": "R→S jour 122,89 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-NVDA-D-RS-122.89-r-2026-12-10",
+      "price": 77.3318,
+      "label": "S→R jour 78,91 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-DECK-D-SR-78.91-a-2026-12-11",
       "auto": true,
-      "created": 1796977119521
+      "created": 1797064356692
+    },
+    {
+      "sym": "DECK",
+      "name": "Deckers Outdoor",
+      "op": "above",
+      "price": 80.4882,
+      "label": "S→R jour 78,91 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-DECK-D-SR-78.91-b-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
     },
     {
       "sym": "CA.PA",
@@ -634,28 +700,6 @@
       "label": "S→R jour 14,22 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
       "id": "auto-CA.PA-D-SR-14.215-b-2026-12-11",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "NFLX",
-      "name": "Netflix",
-      "op": "above",
-      "price": 60.1622,
-      "label": "S→R jour 61,39 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-NFLX-D-SR-61.39-a-2026-12-07",
-      "auto": true,
-      "created": 1796769420066
-    },
-    {
-      "sym": "NFLX",
-      "name": "Netflix",
-      "op": "above",
-      "price": 62.6178,
-      "label": "S→R jour 61,39 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-NFLX-D-SR-61.39-b-2026-12-10",
       "auto": true,
       "created": 1796977119521
     },
@@ -886,9 +930,9 @@
       "price": 1476.3756,
       "label": "S→R jour 1.506,51 · approche",
       "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-ETH-USD-D-SR-1506.5057-a-2026-12-11",
+      "id": "auto-ETH-USD-D-SR-1506.5057-a-2026-12-12",
       "auto": true,
-      "created": 1796987838991
+      "created": 1797064356692
     },
     {
       "sym": "ETH-USD",
@@ -897,42 +941,9 @@
       "price": 1536.6358,
       "label": "S→R jour 1.506,51 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-ETH-USD-D-SR-1506.5057-b-2026-12-11",
+      "id": "auto-ETH-USD-D-SR-1506.5057-b-2026-12-12",
       "auto": true,
-      "created": 1796987838991
-    },
-    {
-      "sym": "C",
-      "name": "Citigroup",
-      "op": "below",
-      "price": 107.7018,
-      "label": "R→S hebdo 105,59 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-C-W-RS-105.59-c-2026-12-07",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "C",
-      "name": "Citigroup",
-      "op": "above",
-      "price": 117.3648,
-      "label": "S→R hebdo 119,76 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-C-W-SR-119.76-a-2026-12-07",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "C",
-      "name": "Citigroup",
-      "op": "above",
-      "price": 122.1552,
-      "label": "S→R hebdo 119,76 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-C-W-SR-119.76-b-2026-12-07",
-      "auto": true,
-      "created": 1796977119521
+      "created": 1797064356692
     },
     {
       "sym": "HEIA.AS",
@@ -1056,15 +1067,15 @@
       "created": 1796977119521
     },
     {
-      "sym": "QCOM",
-      "name": "Qualcomm",
+      "sym": "KO",
+      "name": "Coca-Cola",
       "op": "below",
-      "price": 149.8788,
-      "label": "R→S jour 146,94 · contact",
+      "price": 92.7384,
+      "label": "R→S jour 90,92 · contact",
       "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-QCOM-D-RS-146.94-c-2026-12-10",
+      "id": "auto-KO-D-RS-90.92-c-2026-12-11",
       "auto": true,
-      "created": 1796977119521
+      "created": 1797064356692
     },
     {
       "sym": "BSD.PA",
@@ -1089,6 +1100,28 @@
       "created": 1796987838991
     },
     {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "op": "below",
+      "price": 125.3478,
+      "label": "R→S jour 122,89 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-NVDA-D-RS-122.89-c-2026-12-09",
+      "auto": true,
+      "created": 1796977119521
+    },
+    {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "op": "above",
+      "price": 128.92,
+      "label": "R→S jour 122,89 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-NVDA-D-RS-122.89-r-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
       "sym": "AMG.AS",
       "name": "AMG Critical Materials",
       "op": "below",
@@ -1098,6 +1131,39 @@
       "id": "auto-AMG.AS-D-RS-19.73-c-2026-12-11",
       "auto": true,
       "created": 1796977119521
+    },
+    {
+      "sym": "SAP.DE",
+      "name": "SAP",
+      "op": "below",
+      "price": 178.602,
+      "label": "R→S jour 175,10 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-SAP.DE-D-RS-175.1-c-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "MCD",
+      "name": "McDonald's",
+      "op": "above",
+      "price": 291.9224,
+      "label": "S→R jour 297,88 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-MCD-D-SR-297.88-a-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
+      "sym": "MCD",
+      "name": "McDonald's",
+      "op": "above",
+      "price": 303.8376,
+      "label": "S→R jour 297,88 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-MCD-D-SR-297.88-b-2026-12-11",
+      "auto": true,
+      "created": 1797064356692
     },
     {
       "sym": "TE.PA",
@@ -1144,6 +1210,17 @@
       "created": 1796987838991
     },
     {
+      "sym": "DG.PA",
+      "name": "Vinci",
+      "op": "below",
+      "price": 110.67,
+      "label": "R→S hebdo 108,50 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-DG.PA-W-RS-108.5-c-2026-12-07",
+      "auto": true,
+      "created": 1797064356692
+    },
+    {
       "sym": "AMUN.PA",
       "name": "Amundi",
       "op": "below",
@@ -1153,50 +1230,6 @@
       "id": "auto-AMUN.PA-W-RS-87.45-c-2026-12-07",
       "auto": true,
       "created": 1796977119521
-    },
-    {
-      "sym": "AVGO",
-      "name": "Broadcom",
-      "op": "above",
-      "price": 349.3014,
-      "label": "S→R hebdo 356,43 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-AVGO-W-SR-356.43-a-2026-12-07",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "AVGO",
-      "name": "Broadcom",
-      "op": "above",
-      "price": 363.5586,
-      "label": "S→R hebdo 356,43 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-AVGO-W-SR-356.43-b-2026-12-07",
-      "auto": true,
-      "created": 1796977119521
-    },
-    {
-      "sym": "HUM",
-      "name": "Humana",
-      "op": "above",
-      "price": 462.364,
-      "label": "S→R hebdo 471,80 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-HUM-W-SR-471.8-a-2026-12-07",
-      "auto": true,
-      "created": 1796884326924
-    },
-    {
-      "sym": "HUM",
-      "name": "Humana",
-      "op": "above",
-      "price": 481.236,
-      "label": "S→R hebdo 471,80 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-HUM-W-SR-471.8-b-2026-12-07",
-      "auto": true,
-      "created": 1796884326924
     },
     {
       "sym": "BIM.PA",
