@@ -363,6 +363,17 @@
       "created": 1797340031735
     },
     {
+      "sym": "RMC.SG",
+      "name": "Rémy Cointreau",
+      "op": "above",
+      "price": 58.05,
+      "label": "R→S jour 56,40 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-RMC.SG-D-RS-56.4-r-2026-12-16",
+      "auto": true,
+      "created": 1797407530862
+    },
+    {
       "sym": "INTC",
       "name": "Intel",
       "op": "above",
@@ -744,17 +755,6 @@
       "label": "R→S hebdo 52,30 · contact",
       "note": "Le cours touche le support R→S : surveiller la réaction.",
       "id": "auto-PYPL-W-RS-52.3-c-2026-12-14",
-      "auto": true,
-      "created": 1797349550294
-    },
-    {
-      "sym": "KO",
-      "name": "Coca-Cola",
-      "op": "below",
-      "price": 92.7384,
-      "label": "R→S jour 90,92 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-KO-D-RS-90.92-c-2026-12-15",
       "auto": true,
       "created": 1797349550294
     },
