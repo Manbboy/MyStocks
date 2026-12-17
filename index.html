@@ -1307,7 +1307,7 @@ div.pick.live-menu:not(.it) { position:fixed; width:auto; min-width:220px; }
 <body>
 <div class="wrap">
   <header>
-    <h1>Mes actions <span class="ver" id="appVer">v317</span></h1>
+    <h1>Mes actions <span class="ver" id="appVer">v318</span></h1>
     <button class="btn theme-btn" id="themeBtn" title="Thème"></button>
     <button class="btn theme-btn rot-btn" id="rotBtn" hidden title="Rotation de l'écran"></button>
     <p class="sub" id="updated"></p>
@@ -1500,6 +1500,17 @@ div.pick.live-menu:not(.it) { position:fixed; width:auto; min-width:220px; }
     <div id="txStop" hidden><p class="hint" id="stInfo"></p><div id="stRows"></div>
       <button type="button" class="btn" id="stAdd">+ Ajouter un palier</button>
       <p class="hint">Un palier = une quantité vendue à un prix de stop. Exemple : 10 actions à 87 € et 10 à 85 €. Videz tous les paliers pour retirer les stops de cette valeur.</p></div>
+    <div id="txTokBox" class="tokbox" hidden>
+      <b>Nouveau jeton GitHub</b>
+      <ol>
+        <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a></li>
+        <li>Nom : « Mes actions », expiration au choix (1 an par exemple)</li>
+        <li>Repository access : <i>Only select repositories</i> → <b>MyStocks</b></li>
+        <li>Permissions → Repository → <b>Contents : Read and write</b></li>
+        <li>Generate token, copiez-le, collez-le ci-dessous, puis réessayez</li>
+      </ol>
+      <input id="txTok" placeholder="github_pat_…" autocapitalize="off" spellcheck="false">
+    </div>
     <p class="err" id="txErr"></p>
     <div class="row"><button type="button" class="btn" id="txCancel">Annuler</button><button type="submit" class="btn primary" id="txOk">Enregistrer</button></div>
   </form>
@@ -1631,7 +1642,7 @@ async function submitStops() {
       "stop-loss " + sym + " (" + out.length + ")");
     $("txDlg").classList.remove("show"); toast(out.length ? "🛑 " + out.length + " stop" + (out.length > 1 ? "s" : "") + " enregistré" + (out.length > 1 ? "s" : "") + "." : "Stops retirés.", 2200);
     if (pfView()) renderPf(); else if ($("ov").classList.contains("show")) drawTxMarks();
-  } catch (e) { $("txErr").textContent = e.message === "NOTOKEN" || e.message === "BADTOKEN" ? "Jeton GitHub manquant ou invalide (le même que pour ajouter une opération)." : "Erreur : " + e.message; }
+  } catch (e) { if (e.message === "NOTOKEN" || e.message === "BADTOKEN") txTokAsk(e); else $("txErr").textContent = "Erreur : " + e.message; }
   $("txOk").disabled = false;
 }
 async function pfSpark(card, p) {
@@ -2065,6 +2076,12 @@ const REPO = (() => {
 })();
 const TOK_KEY = "mes-actions-gh-token";
 const getTok = () => { try { return localStorage.getItem(TOK_KEY) || ""; } catch (e) { return ""; } };
+// jeton refusé (souvent expiré) : on l'oublie et on propose d'en coller un nouveau directement dans la fenêtre « + Opération »
+function txTokAsk(err) {
+  if (err.message === "BADTOKEN") setTok("");
+  $("txTokBox").hidden = false; $("txTok").value = "";
+  $("txErr").textContent = err.message === "BADTOKEN" ? "Jeton GitHub refusé (sans doute expiré) : collez-en un nouveau ci-dessus puis réessayez." : "Aucun jeton GitHub sur cet appareil : collez-en un ci-dessus puis réessayez.";
+}
 const setTok = t => { try { t ? localStorage.setItem(TOK_KEY, t) : localStorage.removeItem(TOK_KEY); } catch (e) {} };
 const b64enc = s => btoa(unescape(encodeURIComponent(s)));
 const b64dec = s => decodeURIComponent(escape(atob(s.replace(/\s/g, ""))));
@@ -5283,11 +5300,13 @@ function openTxDlg(edit, stopSym) {
     if (stopSym) sel.value = stopSym;
   }
   $("txSLbl").hidden = !!txEdit;
+  $("txTokBox").hidden = !!getTok(); $("txTok").value = "";
   txMode(); updTxEur();
   $("txDlg").classList.add("show");
 }
 async function submitTx(e) {
   e.preventDefault();
+  if (!$("txTokBox").hidden && $("txTok").value.trim()) { setTok($("txTok").value.trim()); $("txTokBox").hidden = true; toast("Nouveau jeton enregistré sur cet appareil.", 2000); }
   if (document.querySelector('input[name="txType"]:checked').value === "S") return submitStops();
   const own = pfOwner();
   const edit = txEdit;
@@ -5311,7 +5330,7 @@ async function submitTx(e) {
     $("txDlg").classList.remove("show"); toast(edit ? "Opération modifiée." : t.type === "A" ? "Achat enregistré." : "Vente enregistrée.");
     txEdit = null;
     if (pfView()) renderPf(); else if ($("ov").classList.contains("show")) drawTxMarks();
-  } catch (err) { $("txErr").textContent = err.message === "NOTOKEN" || err.message === "BADTOKEN" ? "Jeton GitHub manquant ou invalide (bouton « + Ajouter » d'un autre onglet pour l'enregistrer)." : err.message; }
+  } catch (err) { if (err.message === "NOTOKEN" || err.message === "BADTOKEN") txTokAsk(err); else $("txErr").textContent = err.message; }
   $("txOk").disabled = false;
 }
 $("txForm").addEventListener("submit", submitTx);
