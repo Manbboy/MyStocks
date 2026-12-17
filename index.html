@@ -1307,7 +1307,7 @@ div.pick.live-menu:not(.it) { position:fixed; width:auto; min-width:220px; }
 <body>
 <div class="wrap">
   <header>
-    <h1>Mes actions <span class="ver" id="appVer">v318</span></h1>
+    <h1>Mes actions <span class="ver" id="appVer">v319</span></h1>
     <button class="btn theme-btn" id="themeBtn" title="Thème"></button>
     <button class="btn theme-btn rot-btn" id="rotBtn" hidden title="Rotation de l'écran"></button>
     <p class="sub" id="updated"></p>
@@ -1500,7 +1500,7 @@ div.pick.live-menu:not(.it) { position:fixed; width:auto; min-width:220px; }
     <div id="txStop" hidden><p class="hint" id="stInfo"></p><div id="stRows"></div>
       <button type="button" class="btn" id="stAdd">+ Ajouter un palier</button>
       <p class="hint">Un palier = une quantité vendue à un prix de stop. Exemple : 10 actions à 87 € et 10 à 85 €. Videz tous les paliers pour retirer les stops de cette valeur.</p></div>
-    <div id="txTokBox" class="tokbox" hidden>
+    <div id="txTokBox" class="tokbox">
       <b>Nouveau jeton GitHub</b>
       <ol>
         <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a></li>
@@ -2079,7 +2079,7 @@ const getTok = () => { try { return localStorage.getItem(TOK_KEY) || ""; } catch
 // jeton refusé (souvent expiré) : on l'oublie et on propose d'en coller un nouveau directement dans la fenêtre « + Opération »
 function txTokAsk(err) {
   if (err.message === "BADTOKEN") setTok("");
-  $("txTokBox").hidden = false; $("txTok").value = "";
+  $("txTokBox").classList.add("show"); $("txTok").value = "";
   $("txErr").textContent = err.message === "BADTOKEN" ? "Jeton GitHub refusé (sans doute expiré) : collez-en un nouveau ci-dessus puis réessayez." : "Aucun jeton GitHub sur cet appareil : collez-en un ci-dessus puis réessayez.";
 }
 const setTok = t => { try { t ? localStorage.setItem(TOK_KEY, t) : localStorage.removeItem(TOK_KEY); } catch (e) {} };
@@ -5300,13 +5300,13 @@ function openTxDlg(edit, stopSym) {
     if (stopSym) sel.value = stopSym;
   }
   $("txSLbl").hidden = !!txEdit;
-  $("txTokBox").hidden = !!getTok(); $("txTok").value = "";
+  $("txTokBox").classList.toggle("show", !getTok()); $("txTok").value = "";
   txMode(); updTxEur();
   $("txDlg").classList.add("show");
 }
 async function submitTx(e) {
   e.preventDefault();
-  if (!$("txTokBox").hidden && $("txTok").value.trim()) { setTok($("txTok").value.trim()); $("txTokBox").hidden = true; toast("Nouveau jeton enregistré sur cet appareil.", 2000); }
+  if ($("txTok").value.trim()) { setTok($("txTok").value.trim()); $("txTokBox").classList.remove("show"); toast("Nouveau jeton enregistré sur cet appareil.", 2000); }
   if (document.querySelector('input[name="txType"]:checked').value === "S") return submitStops();
   const own = pfOwner();
   const edit = txEdit;
