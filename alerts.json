@@ -330,6 +330,17 @@
       "created": 1797349550294
     },
     {
+      "sym": "XRP-EUR",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7345,
+      "label": "R→S hebdo 0,6922 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-14",
+      "auto": true,
+      "created": 1797472739407
+    },
+    {
       "sym": "ORCL",
       "name": "Oracle",
       "op": "above",
@@ -867,39 +878,6 @@
       "id": "auto-TE.PA-D-RS-31.54-c-2026-12-16",
       "auto": true,
       "created": 1797414117295
-    },
-    {
-      "sym": "PYPL",
-      "name": "PayPal",
-      "op": "below",
-      "price": 53.346,
-      "label": "R→S hebdo 52,30 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-PYPL-W-RS-52.3-c-2026-12-07",
-      "auto": true,
-      "created": 1797463260699
-    },
-    {
-      "sym": "PYPL",
-      "name": "PayPal",
-      "op": "above",
-      "price": 56.23,
-      "label": "R→S hebdo 52,30 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-PYPL-W-RS-52.3-r-2026-12-14",
-      "auto": true,
-      "created": 1797463260699
-    },
-    {
-      "sym": "PYPL",
-      "name": "PayPal",
-      "op": "above",
-      "price": 54.12,
-      "label": "R→S jour 52,30 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-PYPL-D-RS-52.3-r-2026-12-16",
-      "auto": true,
-      "created": 1797463260699
     },
     {
       "sym": "SAN.PA",
