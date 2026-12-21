@@ -94,7 +94,7 @@
       "created": 1797627287834
     },
     {
-      "id": "zone-zmwx5aiir-h-2026-12-18",
+      "id": "zone-zmwx5aiir-h-2026-12-21",
       "zone": "zmwx5aiir",
       "sym": "NVDA",
       "name": "NVIDIA",
@@ -102,7 +102,7 @@
       "price": 98.7917,
       "label": "entrée dans ma zone ◯ 79,38 – 98,79 (par le haut)",
       "note": "",
-      "created": 1797627287834
+      "created": 1797895253613
     },
     {
       "sym": "OR.PA",
@@ -129,18 +129,6 @@
       "created": 1797540927278
     },
     {
-      "sym": "GE",
-      "name": "GE Aerospace",
-      "op": "above",
-      "price": 343.59,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 341,97–343,59 · 3 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (336,50), sans élastique tendu.",
-      "id": "bia-GE-343.59-2026-09-08",
-      "created": 1797540927278
-    },
-    {
       "sym": "AMUN.PA",
       "name": "Amundi",
       "op": "above",
@@ -151,6 +139,18 @@
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (97,19), sans élastique tendu.",
       "id": "bia-AMUN.PA-98.3-2026-08-07",
       "created": 1797540927278
+    },
+    {
+      "sym": "LMT",
+      "name": "Lockheed Martin",
+      "op": "above",
+      "price": 619.5,
+      "bia": true,
+      "auto": true,
+      "label": "Biarritz · résistance 610,36–619,50 · 3 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (625,59), sans élastique tendu.",
+      "id": "bia-LMT-619.5-2026-08-12",
+      "created": 1797627288625
     },
     {
       "sym": "TE.PA",
@@ -165,6 +165,18 @@
       "created": 1797540927278
     },
     {
+      "sym": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "op": "above",
+      "price": 587.87,
+      "bia": true,
+      "auto": true,
+      "label": "Biarritz · résistance 583,73–587,87 · 2 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (582,70), sans élastique tendu.",
+      "id": "bia-BRK-B-587.87-2026-11-27",
+      "created": 1797540927278
+    },
+    {
       "sym": "CS.PA",
       "name": "AXA",
       "op": "above",
@@ -174,18 +186,6 @@
       "label": "Biarritz · résistance 47,28–47,94 · 2 contacts",
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (46,71), sans élastique tendu.",
       "id": "bia-CS.PA-47.94-2026-11-16",
-      "created": 1797540927278
-    },
-    {
-      "sym": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "op": "above",
-      "price": 587.87,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 583,73–587,87 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (582,39), sans élastique tendu.",
-      "id": "bia-BRK-B-587.87-2026-11-27",
       "created": 1797540927278
     },
     {
@@ -213,16 +213,16 @@
       "created": 1797627288625
     },
     {
-      "sym": "MCD",
-      "name": "McDonald's",
+      "sym": "V",
+      "name": "Visa",
       "op": "above",
-      "price": 288.88,
+      "price": 442.23,
       "bia": true,
       "auto": true,
-      "label": "Biarritz · résistance 283,53–288,88 · 5 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (284,25), sans élastique tendu.",
-      "id": "bia-MCD-288.88-2026-07-07",
-      "created": 1797540927278
+      "label": "Biarritz · résistance 441,49–442,23 · 2 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (430,75), sans élastique tendu.",
+      "id": "bia-V-442.23-2026-11-05",
+      "created": 1797627288625
     },
     {
       "sym": "TFI.PA",
@@ -249,6 +249,18 @@
       "created": 1797627288625
     },
     {
+      "sym": "MCD",
+      "name": "McDonald's",
+      "op": "above",
+      "price": 288.88,
+      "bia": true,
+      "auto": true,
+      "label": "Biarritz · résistance 283,53–288,88 · 5 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (284,59), sans élastique tendu.",
+      "id": "bia-MCD-288.88-2026-07-07",
+      "created": 1797540927278
+    },
+    {
       "sym": "AIR.PA",
       "name": "Airbus",
       "op": "above",
@@ -259,6 +271,18 @@
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (202,71), sans élastique tendu.",
       "id": "bia-AIR.PA-204.85-2026-09-04",
       "created": 1797627288625
+    },
+    {
+      "sym": "DIS",
+      "name": "Disney",
+      "op": "above",
+      "price": 134.39,
+      "bia": true,
+      "auto": true,
+      "label": "Biarritz · résistance 133,89–134,39 · 2 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (128,56), sans élastique tendu.",
+      "id": "bia-DIS-134.39-2026-12-09",
+      "created": 1797895254281
     },
     {
       "sym": "CAP.PA",
@@ -273,18 +297,6 @@
       "created": 1797627288625
     },
     {
-      "sym": "LMT",
-      "name": "Lockheed Martin",
-      "op": "above",
-      "price": 619.5,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 610,36–619,50 · 3 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (625,48), sans élastique tendu.",
-      "id": "bia-LMT-619.5-2026-08-12",
-      "created": 1797627288625
-    },
-    {
       "sym": "ENGI.PA",
       "name": "Engie",
       "op": "above",
@@ -294,18 +306,6 @@
       "label": "Biarritz · résistance 26,55–26,78 · 2 contacts",
       "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (25,74), sans élastique tendu.",
       "id": "bia-ENGI.PA-26.78-2026-12-08",
-      "created": 1797627288625
-    },
-    {
-      "sym": "V",
-      "name": "Visa",
-      "op": "above",
-      "price": 442.23,
-      "bia": true,
-      "auto": true,
-      "label": "Biarritz · résistance 441,49–442,23 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (430,42), sans élastique tendu.",
-      "id": "bia-V-442.23-2026-11-05",
       "created": 1797627288625
     },
     {
@@ -353,17 +353,6 @@
       "created": 1797627289278
     },
     {
-      "sym": "MCD",
-      "name": "McDonald's",
-      "op": "above",
-      "price": 289.1292,
-      "label": "S→R hebdo 283,46 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-MCD-W-SR-283.46-b-2026-12-14",
-      "auto": true,
-      "created": 1797463260699
-    },
-    {
       "sym": "APAM.AS",
       "name": "Aperam",
       "op": "above",
@@ -373,6 +362,17 @@
       "id": "auto-APAM.AS-D-SR-32.4-b-2026-12-18",
       "auto": true,
       "created": 1797627289278
+    },
+    {
+      "sym": "COO",
+      "name": "Cooper Companies",
+      "op": "above",
+      "price": 58.49,
+      "label": "R→S jour 57,69 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-COO-D-RS-57.69-r-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
     },
     {
       "sym": "EN.PA",
@@ -408,15 +408,15 @@
       "created": 1797627289278
     },
     {
-      "sym": "COO",
-      "name": "Cooper Companies",
+      "sym": "MCD",
+      "name": "McDonald's",
       "op": "above",
-      "price": 58.94,
-      "label": "R→S jour 57,69 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-COO-D-RS-57.69-r-2026-12-18",
+      "price": 289.1292,
+      "label": "S→R hebdo 283,46 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-MCD-W-SR-283.46-b-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "ASML.AS",
@@ -430,15 +430,15 @@
       "created": 1797540927975
     },
     {
-      "sym": "MC.PA",
-      "name": "LVMH",
+      "sym": "DELL",
+      "name": "Dell",
       "op": "above",
-      "price": 388.85,
-      "label": "R→S hebdo 364,30 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-MC.PA-W-RS-364.3-r-2026-12-14",
+      "price": 366.0576,
+      "label": "S→R hebdo 358,88 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-DELL-W-SR-358.88-b-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "RMC.SG",
@@ -448,6 +448,17 @@
       "label": "R→S jour 56,40 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
       "id": "auto-RMC.SG-D-RS-56.4-r-2026-12-18",
+      "auto": true,
+      "created": 1797627289278
+    },
+    {
+      "sym": "MC.PA",
+      "name": "LVMH",
+      "op": "above",
+      "price": 388.85,
+      "label": "R→S hebdo 364,30 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-MC.PA-W-RS-364.3-r-2026-12-14",
       "auto": true,
       "created": 1797627289278
     },
@@ -485,15 +496,26 @@
       "created": 1797627289278
     },
     {
-      "sym": "DELL",
-      "name": "Dell",
+      "sym": "XRP-USD",
+      "name": "XRP",
       "op": "above",
-      "price": 366.0576,
-      "label": "S→R hebdo 358,88 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-DELL-W-SR-358.88-b-2026-12-14",
+      "price": 0.7776,
+      "label": "R→S hebdo 0,7406 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-21",
       "auto": true,
-      "created": 1797555718984
+      "created": 1797895254821
+    },
+    {
+      "sym": "XRP-EUR",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7281,
+      "label": "R→S hebdo 0,6922 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
     },
     {
       "sym": "GLE.PA",
@@ -505,6 +527,61 @@
       "id": "auto-GLE.PA-D-SR-68.52-b-2026-12-18",
       "auto": true,
       "created": 1797627289278
+    },
+    {
+      "sym": "GILD",
+      "name": "Gilead Sciences",
+      "op": "below",
+      "price": 143.4222,
+      "label": "R→S hebdo 140,61 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-GILD-W-RS-140.61-c-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
+      "sym": "GILD",
+      "name": "Gilead Sciences",
+      "op": "below",
+      "price": 155.601,
+      "label": "R→S jour 152,55 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-GILD-D-RS-152.55-c-2026-12-14",
+      "auto": true,
+      "created": 1797627289278
+    },
+    {
+      "sym": "GILD",
+      "name": "Gilead Sciences",
+      "op": "above",
+      "price": 156.3778,
+      "label": "R→S jour 152,55 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-GILD-D-RS-152.55-r-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
+      "sym": "KO",
+      "name": "Coca-Cola",
+      "op": "below",
+      "price": 92.7384,
+      "label": "R→S jour 90,92 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-KO-D-RS-90.92-c-2026-12-15",
+      "auto": true,
+      "created": 1797463260699
+    },
+    {
+      "sym": "KO",
+      "name": "Coca-Cola",
+      "op": "above",
+      "price": 93.33,
+      "label": "R→S jour 90,92 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-KO-D-RS-90.92-r-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
     },
     {
       "sym": "DIM.PA",
@@ -562,6 +639,39 @@
       "created": 1797627289278
     },
     {
+      "sym": "^GSPC",
+      "name": "S&P 500",
+      "op": "below",
+      "price": 7058.7466,
+      "label": "R→S hebdo 6.920,34 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-^GSPC-W-RS-6920.3398-c-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
+      "sym": "^GSPC",
+      "name": "S&P 500",
+      "op": "above",
+      "price": 7357.6146,
+      "label": "S→R hebdo 7.507,77 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-^GSPC-W-SR-7507.77-a-2026-12-14",
+      "auto": true,
+      "created": 1797641740655
+    },
+    {
+      "sym": "^GSPC",
+      "name": "S&P 500",
+      "op": "above",
+      "price": 7657.9254,
+      "label": "S→R hebdo 7.507,77 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-^GSPC-W-SR-7507.77-b-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
       "sym": "NRO.PA",
       "name": "Neurones",
       "op": "above",
@@ -590,9 +700,9 @@
       "price": 75.5616,
       "label": "R→S hebdo 74,08 · contact",
       "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-DECK-W-RS-74.08-c-2026-11-30",
+      "id": "auto-DECK-W-RS-74.08-c-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "DECK",
@@ -623,9 +733,9 @@
       "price": 80.4882,
       "label": "S→R jour 78,91 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-DECK-D-SR-78.91-b-2026-12-18",
+      "id": "auto-DECK-D-SR-78.91-b-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "LOTB.BR",
@@ -639,59 +749,26 @@
       "created": 1797627289278
     },
     {
-      "sym": "GILD",
-      "name": "Gilead Sciences",
-      "op": "below",
-      "price": 143.4222,
-      "label": "R→S hebdo 140,61 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-GILD-W-RS-140.61-c-2026-12-14",
-      "auto": true,
-      "created": 1797349550294
-    },
-    {
-      "sym": "GILD",
-      "name": "Gilead Sciences",
-      "op": "below",
-      "price": 155.601,
-      "label": "R→S jour 152,55 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-GILD-D-RS-152.55-c-2026-12-14",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "GILD",
-      "name": "Gilead Sciences",
+      "sym": "SNOW",
+      "name": "Snowflake",
       "op": "above",
-      "price": 156.9,
-      "label": "R→S jour 152,55 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-GILD-D-RS-152.55-r-2026-12-18",
+      "price": 297.8122,
+      "label": "S→R jour 303,89 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-SNOW-D-SR-303.89-a-2026-12-17",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
-      "sym": "KO",
-      "name": "Coca-Cola",
-      "op": "below",
-      "price": 92.7384,
-      "label": "R→S jour 90,92 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-KO-D-RS-90.92-c-2026-12-15",
-      "auto": true,
-      "created": 1797463260699
-    },
-    {
-      "sym": "KO",
-      "name": "Coca-Cola",
+      "sym": "SNOW",
+      "name": "Snowflake",
       "op": "above",
-      "price": 94.195,
-      "label": "R→S jour 90,92 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-KO-D-RS-90.92-r-2026-12-18",
+      "price": 309.9678,
+      "label": "S→R jour 303,89 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-SNOW-D-SR-303.89-b-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "ACA.PA",
@@ -747,127 +824,6 @@
       "id": "auto-ACA.PA-D-SR-15.655-b-2026-12-18",
       "auto": true,
       "created": 1797627289278
-    },
-    {
-      "sym": "LPE.PA",
-      "name": "Laurent-Perrier",
-      "op": "above",
-      "price": 79.38,
-      "label": "S→R hebdo 81,00 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-LPE.PA-W-SR-81-a-2026-10-26",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "LPE.PA",
-      "name": "Laurent-Perrier",
-      "op": "above",
-      "price": 82.62,
-      "label": "S→R hebdo 81,00 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-LPE.PA-W-SR-81-b-2026-12-14",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ETDD.PA",
-      "name": "BNP Easy Euro Stoxx 50",
-      "op": "below",
-      "price": 20.0716,
-      "label": "R→S jour 19,68 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-ETDD.PA-D-RS-19.678-c-2026-12-14",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ETDD.PA",
-      "name": "BNP Easy Euro Stoxx 50",
-      "op": "above",
-      "price": 20.26,
-      "label": "R→S jour 19,68 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-ETDD.PA-D-RS-19.678-r-2026-12-18",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ADBE",
-      "name": "Adobe",
-      "op": "below",
-      "price": 189.9954,
-      "label": "R→S hebdo 186,27 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-ADBE-W-RS-186.27-c-2026-12-14",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ADBE",
-      "name": "Adobe",
-      "op": "above",
-      "price": 206.6624,
-      "label": "S→R jour 210,88 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-ADBE-D-SR-210.88-a-2026-12-18",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ADBE",
-      "name": "Adobe",
-      "op": "above",
-      "price": 215.0976,
-      "label": "S→R jour 210,88 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-ADBE-D-SR-210.88-b-2026-12-18",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "^GSPC",
-      "name": "S&P 500",
-      "op": "below",
-      "price": 7058.7466,
-      "label": "R→S hebdo 6.920,34 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-^GSPC-W-RS-6920.3398-c-2026-11-30",
-      "auto": true,
-      "created": 1797641740655
-    },
-    {
-      "sym": "^GSPC",
-      "name": "S&P 500",
-      "op": "above",
-      "price": 7317.1299,
-      "label": "R→S hebdo 6.920,34 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-^GSPC-W-RS-6920.3398-r-2026-12-14",
-      "auto": true,
-      "created": 1797641740655
-    },
-    {
-      "sym": "^GSPC",
-      "name": "S&P 500",
-      "op": "above",
-      "price": 7357.6146,
-      "label": "S→R hebdo 7.507,77 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-^GSPC-W-SR-7507.77-a-2026-12-14",
-      "auto": true,
-      "created": 1797641740655
-    },
-    {
-      "sym": "^GSPC",
-      "name": "S&P 500",
-      "op": "above",
-      "price": 7657.9254,
-      "label": "S→R hebdo 7.507,77 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-^GSPC-W-SR-7507.77-b-2026-12-14",
-      "auto": true,
-      "created": 1797641740655
     },
     {
       "sym": "SAN.PA",
@@ -958,6 +914,28 @@
       "created": 1797627289278
     },
     {
+      "sym": "DIS",
+      "name": "Disney",
+      "op": "below",
+      "price": 126.2148,
+      "label": "R→S hebdo 123,74 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-DIS-W-RS-123.74-c-2026-12-21",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
+      "sym": "DIS",
+      "name": "Disney",
+      "op": "above",
+      "price": 134.39,
+      "label": "R→S hebdo 123,74 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-DIS-W-RS-123.74-r-2026-12-14",
+      "auto": true,
+      "created": 1797895254821
+    },
+    {
       "sym": "ENGI.PA",
       "name": "Engie",
       "op": "above",
@@ -986,9 +964,9 @@
       "price": 549.78,
       "label": "R→S jour 539,00 · contact",
       "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-BRK-B-D-RS-539-c-2026-12-18",
+      "id": "auto-BRK-B-D-RS-539-c-2026-12-21",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797895254821
     },
     {
       "sym": "TE.PA",
@@ -1005,7 +983,7 @@
       "sym": "TE.PA",
       "name": "Technip Energies",
       "op": "above",
-      "price": 35.6,
+      "price": 35.66,
       "label": "R→S hebdo 32,88 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
       "id": "auto-TE.PA-W-RS-32.88-r-2026-12-14",
