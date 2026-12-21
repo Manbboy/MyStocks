@@ -335,6 +335,10 @@
   .pf-grp em { margin-left:auto; font-style:normal; font-size:13px; }
   .pf-note { margin-top:12px; }
   .imp-list { margin:8px 0 0; padding-left:18px; font-size:13px; line-height:1.5; text-align:left; }
+  .imp-scroll { max-height:55vh; overflow-y:auto; text-align:left; }
+  .imp-sum { margin-top:6px; font-size:13px; text-align:left; }
+  .imp-h { margin-top:10px; font-weight:600; font-size:13px; }
+  .imp-rm { display:block; margin:6px 0 0; font-size:13px; }
   .imp-list li.skip { color:var(--muted); text-decoration:line-through; }
   #txFind { margin-bottom:6px; }
   .f-sug { margin:-4px 0 10px; border:1px solid var(--border); border-radius:10px; max-height:230px; overflow:auto; background:var(--card); }
@@ -1307,7 +1311,7 @@ div.pick.live-menu:not(.it) { position:fixed; width:auto; min-width:220px; }
 <body>
 <div class="wrap">
   <header>
-    <h1>Mes actions <span class="ver" id="appVer">v319</span></h1>
+    <h1>Mes actions <span class="ver" id="appVer">v320</span></h1>
     <button class="btn theme-btn" id="themeBtn" title="Thème"></button>
     <button class="btn theme-btn rot-btn" id="rotBtn" hidden title="Rotation de l'écran"></button>
     <p class="sub" id="updated"></p>
@@ -5211,6 +5215,7 @@ function askImport(raw) {
   history.replaceState(null, "", location.pathname + location.search);       // on retire les données de l'adresse
   let pack;
   try { pack = JSON.parse(decodeURIComponent(escape(atob(raw.replace(/-/g, "+").replace(/_/g, "/"))))); } catch (e) { toast("Lien d'import illisible.", 2500); return; }
+  if (pack.mode === "sync") return askSync(pack);
   const own = pack.owner === "D" ? "D" : "M", cur = ((pfState.data[own] || {}).tx || []);
   const same = (a, b) => a.sym === b.sym && a.date === b.date && a.type === b.type && Math.abs(a.qty - b.qty) < 1e-9 && Math.abs(a.price - b.price) < 1e-9 && Math.abs((+a.fees || 0) - (+b.fees || 0)) < 1e-9;
   const syms = allSymbols();
@@ -5243,6 +5248,71 @@ function askImport(raw) {
         add.forEach((t, k) => { if (!d[own].tx.some(x => same(x, t))) d[own].tx.push(Object.assign({ id:(stamp + k).toString(36) + Math.random().toString(36).slice(2, 6), t:stamp + k }, t)); }); },
         "Portefeuille " + own + " : import de " + add.length + " opération(s)");
       close(); prefs.pfOwner = own; savePrefs(); renderPf(); toast(add.length + " opération" + (add.length > 1 ? "s importées" : " importée") + ".");
+    } catch (err) { $("confErr").textContent = err.message === "NOTOKEN" || err.message === "BADTOKEN" ? "Jeton GitHub manquant ou invalide." : err.message; }
+  };
+}
+/* Rapprochement avec l'export complet d'un courtier (lien #pfimport avec mode "sync") :
+   chaque opération du relevé est cherchée dans le portefeuille (même valeur, même sens, date à ±3 jours, quantité la plus proche) ;
+   identique → rien ; trouvée mais différente → corrigée ; absente → ajoutée. Les opérations du portefeuille absentes du relevé
+   sont listées, et retirées seulement si la case est cochée. Les stops des positions soldées sont retirés. */
+function askSync(pack) {
+  const own = pack.owner === "D" ? "D" : "M", cur = ((pfState.data[own] || {}).tx || []).slice(), syms = allSymbols();
+  const day = d => Date.parse(d + "T00:00:00Z") / 864e5, near = (a, b) => Math.abs(a - b) < 0.005;
+  const used = new Set(), ok = [], fix = [], add = [], unknown = [];
+  (pack.tx || []).forEach(r => {
+    const t = { type:r.type === "V" ? "V" : "A", sym:r.sym, date:r.date, qty:+r.qty, price:+r.price, fees:+r.fees || 0 };
+    if (+r.eur > 0) t.eur = +r.eur;
+    if (!syms.has(t.sym)) { unknown.push(t); return; }
+    const c = cur.filter(x => !used.has(x) && x.sym === t.sym && x.type === t.type && Math.abs(day(x.date) - day(t.date)) <= 3)
+      .sort((a, b) => Math.abs(a.qty - t.qty) - Math.abs(b.qty - t.qty) || Math.abs(day(a.date) - day(t.date)) - Math.abs(day(b.date) - day(t.date)))[0];
+    if (!c) { add.push(t); return; }
+    used.add(c);
+    const same = c.date === t.date && Math.abs(c.qty - t.qty) < 1e-6 && near(c.price, t.price) && near(+c.fees || 0, t.fees) && (!t.eur || near(+c.eur || 0, t.eur));
+    (same ? ok : fix).push({ old:c, t });
+  });
+  const extra = cur.filter(x => !used.has(x));
+  const nm = sy => (syms.get(sy) || { name:sy }).name;
+  const d8 = d => new Date(d + "T00:00:00Z").toLocaleDateString("fr-FR", { timeZone:"UTC" });
+  const q = v => fmt(v, null).replace(/,00$/, "");
+  const line = t => (t.type === "A" ? "Achat" : "Vente") + " " + d8(t.date) + " · " + nm(t.sym) + " · " + q(t.qty) + " × " + fmt(t.price, null) + (t.fees ? " + frais " + fmt(t.fees, null) : "");
+  const box = $("confText"); box.innerHTML = "";
+  box.insertAdjacentHTML("beforeend", "<b>Rapprocher le portefeuille " + own + " avec " + (pack.src || "le relevé") + "</b><div class=\"imp-sum\"></div>");
+  box.querySelector(".imp-sum").textContent = (pack.tx || []).length + " opérations dans le relevé : " + ok.length + " déjà correctes, " + fix.length + " à corriger, " + add.length + " à ajouter" + (unknown.length ? ", " + unknown.length + " ignorée(s) (valeur absente des onglets)" : "") + ".";
+  const wrap = document.createElement("div"); wrap.className = "imp-scroll"; box.appendChild(wrap);
+  const sect = (title, arr, f) => { if (!arr.length) return; const h = document.createElement("div"); h.className = "imp-h"; h.textContent = title; wrap.appendChild(h);
+    const ul = document.createElement("ul"); ul.className = "imp-list"; arr.forEach(x => { const li = document.createElement("li"); f(li, x); ul.appendChild(li); }); wrap.appendChild(ul); };
+  sect("À ajouter", add, (li, t) => li.textContent = line(t));
+  sect("À corriger (avant → après)", fix, (li, x) => li.textContent = line(x.old) + "  →  " + line(x.t));
+  let rm = null;
+  if (extra.length) {
+    sect("Dans l'app mais pas dans le relevé", extra, (li, t) => li.textContent = line(t));
+    const lb = document.createElement("label"); lb.className = "imp-rm"; lb.innerHTML = '<input type="checkbox"> Retirer ces ' + extra.length + " opération(s)"; wrap.appendChild(lb);
+    rm = lb.querySelector("input");
+  }
+  sect("Ignorées (valeur absente des onglets)", unknown, (li, t) => { li.className = "skip"; li.textContent = line(t); });
+  const n0 = add.length + fix.length;
+  const after = () => { const keep = cur.filter(x => !(rm && rm.checked && extra.includes(x))).map(x => { const f = fix.find(y => y.old === x); return f ? Object.assign({}, x, f.t) : x; }); return keep.concat(add); };
+  const upd = () => { const n = n0 + (rm && rm.checked ? extra.length : 0), L = after();
+    const bad = [...new Set(L.map(t => t.sym))].map(sy => checkTxList(L, sy)).find(x => x) || "";
+    $("confErr").textContent = bad; $("confYes").textContent = n ? "Appliquer " + n + " changement" + (n > 1 ? "s" : "") : "Fermer"; $("confYes").disabled = !!bad && n > 0; };
+  if (rm) rm.onchange = upd;
+  upd();
+  $("confDlg").classList.add("show");
+  const close = () => { $("confDlg").classList.remove("show"); $("confYes").textContent = "Retirer"; $("confYes").disabled = false; };
+  $("confNo").onclick = close;
+  $("confYes").onclick = async () => {
+    const del = rm && rm.checked ? extra : [];
+    if (!n0 && !del.length) { close(); return; }
+    try {
+      const stamp = Date.now();
+      await pfSave(d => { d[own] = d[own] || { tx:[] }; const L = d[own].tx;
+        const key = x => x.id || x.sym + x.date + x.type + x.qty;
+        fix.forEach(f => { const i = L.findIndex(x => key(x) === key(f.old)); if (i >= 0) { L[i] = Object.assign({}, L[i], f.t); if (!f.t.eur) delete L[i].eur; } });
+        del.forEach(o => { const i = L.findIndex(x => key(x) === key(o)); if (i >= 0) L.splice(i, 1); });
+        add.forEach((t, k) => L.push(Object.assign({ id:(stamp + k).toString(36) + Math.random().toString(36).slice(2, 6), t:stamp + k }, t)));
+        if (d[own].stops) { const open = new Set(pfPositions(L).filter(p => p.qty > 1e-9).map(p => p.sym)); Object.keys(d[own].stops).forEach(k => { if (!open.has(k)) delete d[own].stops[k]; }); } },
+        "Portefeuille " + own + " : rapprochement " + (pack.src || "relevé") + " (" + add.length + " ajout(s), " + fix.length + " correction(s), " + del.length + " retrait(s))");
+      close(); prefs.pfOwner = own; savePrefs(); renderPf(); toast("Portefeuille rapproché du relevé.", 2500);
     } catch (err) { $("confErr").textContent = err.message === "NOTOKEN" || err.message === "BADTOKEN" ? "Jeton GitHub manquant ou invalide." : err.message; }
   };
 }
