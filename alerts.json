@@ -499,23 +499,12 @@
       "sym": "XRP-USD",
       "name": "XRP",
       "op": "above",
-      "price": 0.7776,
+      "price": 0.7551,
       "label": "R→S hebdo 0,7406 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-21",
+      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-22",
       "auto": true,
-      "created": 1797895254821
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7281,
-      "label": "R→S hebdo 0,6922 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-21",
-      "auto": true,
-      "created": 1797895254821
+      "created": 1797908110774
     },
     {
       "sym": "GLE.PA",
@@ -527,6 +516,17 @@
       "id": "auto-GLE.PA-D-SR-68.52-b-2026-12-18",
       "auto": true,
       "created": 1797627289278
+    },
+    {
+      "sym": "XRP-EUR",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7064,
+      "label": "R→S hebdo 0,6922 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-22",
+      "auto": true,
+      "created": 1797908110774
     },
     {
       "sym": "GILD",
@@ -554,7 +554,7 @@
       "sym": "GILD",
       "name": "Gilead Sciences",
       "op": "above",
-      "price": 156.3778,
+      "price": 156.38,
       "label": "R→S jour 152,55 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
       "id": "auto-GILD-D-RS-152.55-r-2026-12-21",
@@ -771,59 +771,26 @@
       "created": 1797895254821
     },
     {
-      "sym": "ACA.PA",
-      "name": "Crédit Agricole",
-      "op": "below",
-      "price": 14.6523,
-      "label": "R→S hebdo 14,37 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-ACA.PA-W-RS-14.365-c-2026-12-14",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ACA.PA",
-      "name": "Crédit Agricole",
+      "sym": "ETH-USD",
+      "name": "Ethereum",
       "op": "above",
-      "price": 15.8907,
-      "label": "S→R hebdo 16,22 · approche",
+      "price": 1507.8299,
+      "label": "S→R jour 1.538,60 · approche",
       "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-ACA.PA-W-SR-16.215-a-2026-12-14",
+      "id": "auto-ETH-USD-D-SR-1538.6019-a-2026-12-22",
       "auto": true,
-      "created": 1797627289278
+      "created": 1797908110774
     },
     {
-      "sym": "ACA.PA",
-      "name": "Crédit Agricole",
+      "sym": "ETH-USD",
+      "name": "Ethereum",
       "op": "above",
-      "price": 16.5393,
-      "label": "S→R hebdo 16,22 · franchie",
+      "price": 1569.3739,
+      "label": "S→R jour 1.538,60 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-ACA.PA-W-SR-16.215-b-2026-12-14",
+      "id": "auto-ETH-USD-D-SR-1538.6019-b-2026-12-22",
       "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ACA.PA",
-      "name": "Crédit Agricole",
-      "op": "above",
-      "price": 15.3419,
-      "label": "S→R jour 15,66 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-ACA.PA-D-SR-15.655-a-2026-12-18",
-      "auto": true,
-      "created": 1797627289278
-    },
-    {
-      "sym": "ACA.PA",
-      "name": "Crédit Agricole",
-      "op": "above",
-      "price": 15.9681,
-      "label": "S→R jour 15,66 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-ACA.PA-D-SR-15.655-b-2026-12-18",
-      "auto": true,
-      "created": 1797627289278
+      "created": 1797908110774
     },
     {
       "sym": "SAN.PA",
