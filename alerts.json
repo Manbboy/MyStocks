@@ -450,6 +450,17 @@
       "created": 1797975979649
     },
     {
+      "sym": "ETH-USD",
+      "name": "Ethereum",
+      "op": "above",
+      "price": 1569.3739,
+      "label": "S→R jour 1.538,60 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-ETH-USD-D-SR-1538.6019-b-2026-12-23",
+      "auto": true,
+      "created": 1797990412302
+    },
+    {
       "sym": "LOTB.BR",
       "name": "Lotus Bakeries",
       "op": "above",
@@ -897,28 +908,6 @@
       "label": "S→R hebdo 92,60 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
       "id": "auto-VETO.PA-W-SR-92.6-b-2026-12-21",
-      "auto": true,
-      "created": 1797975979649
-    },
-    {
-      "sym": "SNOW",
-      "name": "Snowflake",
-      "op": "above",
-      "price": 297.8122,
-      "label": "S→R jour 303,89 · approche",
-      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-SNOW-D-SR-303.89-a-2026-12-22",
-      "auto": true,
-      "created": 1797975979649
-    },
-    {
-      "sym": "SNOW",
-      "name": "Snowflake",
-      "op": "above",
-      "price": 309.9678,
-      "label": "S→R jour 303,89 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-SNOW-D-SR-303.89-b-2026-12-22",
       "auto": true,
       "created": 1797975979649
     },
