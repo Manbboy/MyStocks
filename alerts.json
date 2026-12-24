@@ -112,7 +112,7 @@
       "bia": true,
       "auto": true,
       "label": "Biarritz · résistance 441,49–442,23 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (431,48), sans élastique tendu.",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (432,18), sans élastique tendu.",
       "id": "bia-V-442.23-2026-11-05",
       "created": 1797627288625
     },
@@ -160,7 +160,7 @@
       "bia": true,
       "auto": true,
       "label": "Biarritz · résistance 286,66–288,88 · 4 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (285,00), sans élastique tendu.",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (285,28), sans élastique tendu.",
       "id": "bia-MCD-288.88-2026-07-07",
       "created": 1797540927278
     },
@@ -184,7 +184,7 @@
       "bia": true,
       "auto": true,
       "label": "Biarritz · résistance 291,40–295,20 · 2 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (293,26), sans élastique tendu.",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (293,07), sans élastique tendu.",
       "id": "bia-ABBV-295.2-2026-10-15",
       "created": 1798062158856
     },
@@ -267,8 +267,8 @@
       "price": 301,
       "bia": true,
       "auto": true,
-      "label": "Biarritz · résistance 297,59–301,00 · 4 contacts",
-      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (302,35), sans élastique tendu.",
+      "label": "Biarritz · résistance 297,59–301,00 · 5 contacts",
+      "note": "Étincelle Biarritz possible : confirmer à la clôture au-dessus de la résistance et de la bande de Bollinger haute (302,44), sans élastique tendu.",
       "id": "bia-TXN-301-2026-07-21",
       "created": 1797975978983
     },
@@ -417,6 +417,17 @@
       "created": 1797975979649
     },
     {
+      "sym": "ETH-USD",
+      "name": "Ethereum",
+      "op": "above",
+      "price": 1569.3739,
+      "label": "S→R jour 1.538,60 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-ETH-USD-D-SR-1538.6019-b-2026-12-24",
+      "auto": true,
+      "created": 1798077261822
+    },
+    {
       "sym": "LPE.PA",
       "name": "Laurent-Perrier",
       "op": "above",
@@ -514,17 +525,6 @@
       "id": "auto-ML.PA-D-SR-33.46-b-2026-12-23",
       "auto": true,
       "created": 1798062159362
-    },
-    {
-      "sym": "ETH-USD",
-      "name": "Ethereum",
-      "op": "above",
-      "price": 1569.3739,
-      "label": "S→R jour 1.538,60 · franchie",
-      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
-      "id": "auto-ETH-USD-D-SR-1538.6019-b-2026-12-23",
-      "auto": true,
-      "created": 1797990412302
     },
     {
       "sym": "SAN.PA",
@@ -676,9 +676,9 @@
       "price": 64.7584,
       "label": "S→R jour 66,08 · approche",
       "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
-      "id": "auto-NFLX-D-SR-66.08-a-2026-12-21",
+      "id": "auto-NFLX-D-SR-66.08-a-2026-12-22",
       "auto": true,
-      "created": 1798062159362
+      "created": 1798077261822
     },
     {
       "sym": "NFLX",
