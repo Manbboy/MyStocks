@@ -484,6 +484,17 @@
       "created": 1798583463473
     },
     {
+      "sym": "XRP-USD",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7918,
+      "label": "R→S hebdo 0,7406 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-28",
+      "auto": true,
+      "created": 1798583463473
+    },
+    {
       "sym": "EN.PA",
       "name": "Bouygues",
       "op": "above",
@@ -550,17 +561,6 @@
       "created": 1798583463473
     },
     {
-      "sym": "XRP-USD",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7918,
-      "label": "R→S hebdo 0,7406 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
       "sym": "NRG.PA",
       "name": "NRJ Group",
       "op": "above",
@@ -612,6 +612,17 @@
       "label": "S→R jour 102,34 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
       "id": "auto-SAN.PA-D-SR-102.34-b-2026-12-29",
+      "auto": true,
+      "created": 1798583463473
+    },
+    {
+      "sym": "XRP-EUR",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7399,
+      "label": "R→S hebdo 0,6922 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
       "auto": true,
       "created": 1798583463473
     },
@@ -724,28 +735,6 @@
       "id": "auto-MC.PA-W-RS-364.3-r-2026-12-21",
       "auto": true,
       "created": 1797975979649
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "below",
-      "price": 0.706,
-      "label": "R→S hebdo 0,6922 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-c-2026-11-23",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7399,
-      "label": "R→S hebdo 0,6922 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
     },
     {
       "sym": "UNH",
