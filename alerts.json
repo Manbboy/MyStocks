@@ -517,17 +517,6 @@
       "created": 1798670190425
     },
     {
-      "sym": "XRP-USD",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7918,
-      "label": "R→S hebdo 0,7406 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
       "sym": "SAN.PA",
       "name": "Sanofi",
       "op": "below",
@@ -737,28 +726,6 @@
       "created": 1798670190425
     },
     {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "below",
-      "price": 0.706,
-      "label": "R→S hebdo 0,6922 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-c-2026-11-23",
-      "auto": true,
-      "created": 1798670190425
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7399,
-      "label": "R→S hebdo 0,6922 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
       "sym": "MT.AS",
       "name": "ArcelorMittal",
       "op": "above",
@@ -869,6 +836,28 @@
       "created": 1798670190425
     },
     {
+      "sym": "XRP-USD",
+      "name": "XRP",
+      "op": "below",
+      "price": 0.7554,
+      "label": "R→S hebdo 0,7406 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-XRP-USD-W-RS-0.7406-c-2026-12-07",
+      "auto": true,
+      "created": 1798682336896
+    },
+    {
+      "sym": "XRP-USD",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7918,
+      "label": "R→S hebdo 0,7406 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-28",
+      "auto": true,
+      "created": 1798583463473
+    },
+    {
       "sym": "AVGO",
       "name": "Broadcom",
       "op": "below",
@@ -911,6 +900,17 @@
       "id": "auto-BSD.PA-D-SR-5.5-b-2026-12-30",
       "auto": true,
       "created": 1798670190425
+    },
+    {
+      "sym": "KO",
+      "name": "Coca-Cola",
+      "op": "below",
+      "price": 92.7384,
+      "label": "R→S jour 90,92 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-KO-D-RS-90.92-c-2026-12-30",
+      "auto": true,
+      "created": 1798682336896
     },
     {
       "sym": "TRI.PA",
