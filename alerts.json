@@ -432,7 +432,7 @@
       "sym": "COO",
       "name": "Cooper Companies",
       "op": "above",
-      "price": 58.3525,
+      "price": 58.36,
       "label": "R→S jour 57,69 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
       "id": "auto-COO-D-RS-57.69-r-2026-12-31",
@@ -484,17 +484,6 @@
       "created": 1798670190425
     },
     {
-      "sym": "BABA",
-      "name": "Alibaba",
-      "op": "above",
-      "price": 83.55,
-      "label": "R→S hebdo 81,01 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-BABA-W-RS-81.01-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
       "sym": "XRP-EUR",
       "name": "XRP",
       "op": "above",
@@ -504,6 +493,17 @@
       "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
       "auto": true,
       "created": 1798755760685
+    },
+    {
+      "sym": "BABA",
+      "name": "Alibaba",
+      "op": "above",
+      "price": 83.55,
+      "label": "R→S hebdo 81,01 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-BABA-W-RS-81.01-r-2026-12-28",
+      "auto": true,
+      "created": 1798583463473
     },
     {
       "sym": "SAN.PA",
@@ -553,7 +553,7 @@
       "sym": "AVGO",
       "name": "Broadcom",
       "op": "above",
-      "price": 391.845,
+      "price": 391.85,
       "label": "R→S jour 380,84 · réaction",
       "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
       "id": "auto-AVGO-D-RS-380.84-r-2026-12-31",
