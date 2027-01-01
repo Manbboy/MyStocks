@@ -319,17 +319,6 @@
       "created": 1798670190425
     },
     {
-      "sym": "XRP-USD",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7918,
-      "label": "R→S hebdo 0,7406 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-USD-W-RS-0.7406-r-2026-12-28",
-      "auto": true,
-      "created": 1798583463473
-    },
-    {
       "sym": "^GSPC",
       "name": "S&P 500",
       "op": "below",
@@ -506,6 +495,17 @@
       "created": 1798583463473
     },
     {
+      "sym": "XRP-EUR",
+      "name": "XRP",
+      "op": "above",
+      "price": 0.7399,
+      "label": "R→S hebdo 0,6922 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
+      "auto": true,
+      "created": 1798755760685
+    },
+    {
       "sym": "SAN.PA",
       "name": "Sanofi",
       "op": "below",
@@ -623,28 +623,6 @@
       "label": "S→R jour 33,46 · franchie",
       "note": "La résistance S→R est franchie : à confirmer à la clôture.",
       "id": "auto-ML.PA-D-SR-33.46-b-2026-12-31",
-      "auto": true,
-      "created": 1798755760685
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "below",
-      "price": 0.706,
-      "label": "R→S hebdo 0,6922 · contact",
-      "note": "Le cours touche le support R→S : surveiller la réaction.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-c-2026-11-23",
-      "auto": true,
-      "created": 1798755760685
-    },
-    {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7399,
-      "label": "R→S hebdo 0,6922 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
       "auto": true,
       "created": 1798755760685
     },
@@ -878,6 +856,28 @@
       "id": "auto-MT.AS-D-SR-59.34-b-2026-12-31",
       "auto": true,
       "created": 1798755760685
+    },
+    {
+      "sym": "LOTB.BR",
+      "name": "Lotus Bakeries",
+      "op": "below",
+      "price": 14626.8,
+      "label": "R→S jour 14.340,00 · contact",
+      "note": "Le cours touche le support R→S : surveiller la réaction.",
+      "id": "auto-LOTB.BR-D-RS-14340-c-2026-12-31",
+      "auto": true,
+      "created": 1798769379643
+    },
+    {
+      "sym": "LOTB.BR",
+      "name": "Lotus Bakeries",
+      "op": "above",
+      "price": 14820,
+      "label": "R→S jour 14.340,00 · réaction",
+      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
+      "id": "auto-LOTB.BR-D-RS-14340-r-2026-12-30",
+      "auto": true,
+      "created": 1798769379643
     },
     {
       "sym": "BSD.PA",
