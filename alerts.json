@@ -484,17 +484,6 @@
       "created": 1798670190425
     },
     {
-      "sym": "XRP-EUR",
-      "name": "XRP",
-      "op": "above",
-      "price": 0.7399,
-      "label": "R→S hebdo 0,6922 · réaction",
-      "note": "Rebond sur le support R→S : le cours repasse au-dessus du plus haut de la bougie de contact.",
-      "id": "auto-XRP-EUR-W-RS-0.6922-r-2026-12-28",
-      "auto": true,
-      "created": 1798755760685
-    },
-    {
       "sym": "BABA",
       "name": "Alibaba",
       "op": "above",
@@ -878,6 +867,28 @@
       "id": "auto-LOTB.BR-D-RS-14340-r-2026-12-30",
       "auto": true,
       "created": 1798769379643
+    },
+    {
+      "sym": "OVH.PA",
+      "name": "OVH Groupe S.A.",
+      "op": "above",
+      "price": 19.208,
+      "label": "S→R hebdo 19,60 · approche",
+      "note": "Le cours vient tester par le dessous l'ancien support devenu résistance (S→R).",
+      "id": "auto-OVH.PA-W-SR-19.6-a-2026-12-21",
+      "auto": true,
+      "created": 1798856170402
+    },
+    {
+      "sym": "OVH.PA",
+      "name": "OVH Groupe S.A.",
+      "op": "above",
+      "price": 19.992,
+      "label": "S→R hebdo 19,60 · franchie",
+      "note": "La résistance S→R est franchie : à confirmer à la clôture.",
+      "id": "auto-OVH.PA-W-SR-19.6-b-2026-12-28",
+      "auto": true,
+      "created": 1798856170402
     },
     {
       "sym": "BSD.PA",
